@@ -1,16 +1,20 @@
-## Hi there 👋
+# Yo, I'm Panther538 🍕
 
-<!--
-**Panther538/Panther538** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Open-source maintainer who loves climbing
 
-Here are some ideas to get you started:
+**Daily drivers:** Julia, Haskell, Python & Flask, C & Linux, Rust & WebAssembly, Java & Kotlin, SQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Right now
+
+- 📍 Around Galway Ireland
+- 🔨 Building a side project that keeps growing
+- 📚 Learning Bash and C#
+
+### Spoken languages
+
+- Speaks Malay, Danish & a bit of Czech
+
+### Away from the keyboard
+
+- Never far from meditation
+- Usually outside when the weather cooperates
